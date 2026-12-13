@@ -1,5 +1,5 @@
-# Hotel-Booking-System
-final project (Hotel Booking System) +mini project (saucedemo)
+# School-Management-System.
+final project (School Management System.) +mini project (saucedemo)
 
 1)mini project (saucedemo) :- 
 
