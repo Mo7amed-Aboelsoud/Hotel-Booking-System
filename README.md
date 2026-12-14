@@ -1,5 +1,5 @@
 # School-Management-System
-final project (School Management System.) +mini project (saucedemo)
+final project (School Management System) +mini project (saucedemo)
 
 1)mini project (saucedemo) :- 
 
