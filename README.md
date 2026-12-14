@@ -8,18 +8,16 @@ final project (School Management System) +mini project (saucedemo)
 3- Documentation :- https://drive.google.com/drive/folders/1ebW_h0TZW0etqY3uh9s1G1hOHeFwTKjb?usp=sharing
 
 --------------------------------------------------------------------------------------------------------
-### 2) final project (School Management System) :-
+## 2. Final Project — School Management System
 
-1- Intro Video:- https://drive.google.com/drive/folders/1ew_BZ__rmMbU0iU1hnfX1cmm8wSbLjfW?usp=sharing 
+Overview of the School Management System project, features, and supporting materials.
 
-2- AI Infographic:- https://drive.google.com/drive/folders/13SnZ9oVKQdtS64008VvRqJtW043xxESC?usp=sharing
-
-3- Presentation :- https://drive.google.com/drive/folders/1Fn7HKIuTO2PHGFDE0r6OxYaWYISRnaZ5?usp=sharing
-
-4- Project Booklet (PDF):- https://drive.google.com/drive/folders/1ijEGjzQ6dY0Wvb7p310ejwxNxNNnqTJR?usp=sharing
-
-5- School Management System (Drive):- https://drive.google.com/drive/folders/1g-0hxuPiz8BshWdCxxJoKMREPmnGoGH9?usp=sharing
-
-6- School Management System Source (GitHub):- https://github.com/ProjectsAndPrograms/school-management-system
-
-7- School Management System (Live):- https://school-management-system.xo.je
+| Deliverable | Description | Link |
+| :--- | :--- | :--- |
+| **Intro Video** | Short overview and demo video | [Watch Video](https://drive.google.com/drive/folders/1ew_BZ__rmMbU0iU1hnfX1cmm8wSbLjfW?usp=sharing) |
+| **AI Infographic** | Visual summary generated with AI | [View Infographic](https://drive.google.com/drive/folders/13SnZ9oVKQdT_S64008VvRqJtW043xxESC?usp=sharing) |
+| **Presentation** | Final project presentation deck | [View Slides](https://drive.google.com/drive/folders/1Fn7HKIuTO2PHGFDE0r6OxYaWYISRnaZ5?usp=sharing) |
+| **Project Booklet (PDF)** | Complete project documentation booklet | [Download / View PDF](https://drive.google.com/drive/folders/1ijEGjzQ6dY0Wvb7p310ejwxNxNNnqTJR?usp=sharing) |
+| **Project Drive** | Additional project assets and folders | [Open Drive](https://drive.google.com/drive/folders/1g-0hxuPiz8BshWdCxxJoKMREPmGoGH9?usp=sharing) |
+| **Source Code (GitHub)** | Repository containing the project source code | [View Repository](https://github.com/ProjectsAndPrograms/school-management-system) |
+| **Live Demo** | Deployed live version of the system | [Visit Live App](https://school-management-system.xo.je) |
