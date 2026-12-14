@@ -8,7 +8,6 @@ final project (School Management System) +mini project (saucedemo)
 3- Documentation :- https://drive.google.com/drive/folders/1ebW_h0TZW0etqY3uh9s1G1hOHeFwTKjb?usp=sharing
 
 --------------------------------------------------------------------------------------------------------
-
 2) final project (School Management System) :-
 
 1- Intro Video:- https://drive.google.com/drive/folders/1ew_BZ__rmMbU0iU1hnfX1cmm8wSbLjfW?usp=sharing 
