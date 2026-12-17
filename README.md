@@ -18,7 +18,7 @@
 
 ## 🏫 Final Project
 
-**End-to-end testing of a multi-role School Management System (Admin, Owner, Teacher, Student).
+End-to-end testing of a multi-role School Management System (**Admin, Owner, Teacher, Student**).
 
 | Phase | What we did |
 | :--- | :--- |
