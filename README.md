@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎓 Software Testing Projects
+# 🎓 Software Testing Portfolio
 
 **Digital Egypt Pioneers Initiative (DEPI) · Software Testing Track**
 
@@ -10,19 +10,24 @@
 ![API Testing](https://img.shields.io/badge/API_Testing-005571?style=for-the-badge)
 ![Manual Testing](https://img.shields.io/badge/Manual_Testing-6E40C9?style=for-the-badge)
 
+[🏫 Final Project](#-final-project) · [👥 Team](#-meet-the-team) · [🛒 Mini Project](#-mini-project)
+
 </div>
 
 ---
 
-## 📌 Contents
-1. **Final Project:** School Management System
-2. **Mini Project:** SauceDemo
+## 🏫 Final Project
 
----
+**School Management System:** end-to-end testing of a multi-role system (**Admin · Owner · Teacher · Student**).
 
-## 🏫 Final Project – School Management System
+| Phase | What we did |
+| :--- | :--- |
+| 📝 **Manual Testing** | Requirements analysis, user stories, test cases and bug reports |
+| 🔌 **API Testing** | Endpoint testing and data validation |
+| 🤖 **Automation** | Java, Selenium and TestNG with Page Object Model |
+| 📚 **Documentation** | Final documentation and presentation |
 
-End-to-end testing of a multi-role system (**Admin, Owner, Teacher, Student**): Manual Testing, API Testing and Test Automation (Selenium + TestNG with Page Object Model).
+### 🔗 Deliverables
 
 | # | Item | Link |
 | :---: | :--- | :---: |
@@ -34,12 +39,36 @@ End-to-end testing of a multi-role system (**Admin, Owner, Teacher, Student**): 
 | 6 | 💻 System Source (third-party) | [GitHub](https://github.com/ProjectsAndPrograms/school-management-system) |
 | 7 | 🌐 Live System | [Open](https://school-management-system.xo.je) |
 
-**Team Leader:** Mohamed Abo-Elsoud  
-**Supervisor:** Eng. Basel Abdelsalam
+---
+
+## 👥 Meet the Team
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="220">👨‍💻<br><b>Mohamed Abo-Elsoud</b><br><sub>⭐ Team Leader · QA Engineer</sub></td>
+    <td align="center" width="220">👨‍💻<br><b>Ahmed Abdelaziz</b><br><sub>QA Engineer</sub></td>
+    <td align="center" width="220">👩‍💻<br><b>Rowaida Ashraf</b><br><sub>QA Engineer</sub></td>
+  </tr>
+  <tr>
+    <td align="center">👨‍💻<br><b>Mohamed Ali</b><br><sub>QA Engineer</sub></td>
+    <td align="center">👨‍💻<br><b>Ahmed Slama</b><br><sub>QA Engineer</sub></td>
+    <td align="center">👩‍💻<br><b>Menna Osama</b><br><sub>QA Engineer</sub></td>
+  </tr>
+</table>
+
+<sub>Every member contributed to Manual, API and Automation testing.</sub>
+
+**🎓 Supervised by Eng. Basel Abdelsalam**
+
+</div>
 
 ---
 
-## 🛒 Mini Project – SauceDemo
+## 🛒 Mini Project
+
+**SauceDemo** testing project.
 
 | # | Item | Link |
 | :---: | :--- | :---: |
