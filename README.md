@@ -18,7 +18,11 @@
 
 ## 🏫 Final Project
 
+
+## 📌 Overview
 End-to-end testing of a multi-role School Management System (**Admin, Owner, Teacher, Student**).
+
+## 🧪 Testing Scope
 
 | Phase | What we did |
 | :--- | :--- |
