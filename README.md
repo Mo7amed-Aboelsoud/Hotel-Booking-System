@@ -45,23 +45,25 @@
 
 <div align="center">
 
-<h2>⭐ Mohamed Abo-Elsoud</h2>
-<h4>Team Leader · QA Engineer</h4>
-
 <table>
   <tr>
-    <td align="center" width="220">👨‍💻<br><b>Ahmed Abdelaziz</b><br><sub>QA Engineer</sub></td>
-    <td align="center" width="220">👩‍💻<br><b>Rowaida Ashraf</b><br><sub>QA Engineer</sub></td>
-    <td align="center" width="220">👨‍💻<br><b>Mohamed Ali</b><br><sub>QA Engineer</sub></td>
+    <td align="center" colspan="5">
+      <h3>⭐ Mohamed Abo-Elsoud</h3>
+      <b>Team Leader · QA Engineer</b>
+    </td>
   </tr>
   <tr>
-    <td align="center">👨‍💻<br><b>Ahmed Slama</b><br><sub>QA Engineer</sub></td>
-    <td align="center">👩‍💻<br><b>Menna Osama</b><br><sub>QA Engineer</sub></td>
-    <td align="center">🤝<br><b>One Team</b><br><sub>Manual · API · Automation</sub></td>
+    <td align="center" width="180"><b>Ahmed Abdelaziz</b><br><sub>QA Engineer</sub></td>
+    <td align="center" width="180"><b>Rowaida Ashraf</b><br><sub>QA Engineer</sub></td>
+    <td align="center" width="180"><b>Mohamed Ali</b><br><sub>QA Engineer</sub></td>
+    <td align="center" width="180"><b>Ahmed Slama</b><br><sub>QA Engineer</sub></td>
+    <td align="center" width="180"><b>Menna Osama</b><br><sub>QA Engineer</sub></td>
   </tr>
 </table>
 
-<h3>🎓 Supervised by Eng. Basil Abdelsalam</h3>
+<br>
+
+🎓 <b>Supervised by Eng. Basil Abdelsalam</b>
 
 </div>
 
