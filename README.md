@@ -41,7 +41,7 @@
 
 ---
 
-## 👥 Meet the Team
+ ## 👥 Team
 
 <div align="center">
 
