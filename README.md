@@ -27,7 +27,7 @@ End-to-end testing of a multi-role School Management System (**Admin, Owner, Tea
 | 🤖 **Automation** | Java, Selenium and TestNG with Page Object Model |
 | 📚 **Documentation** | Final documentation and presentation |
 
-### 🔗 Deliverables
+### 🔗  Project Links
 
 | # | Item | Link |
 | :---: | :--- | :---: |
