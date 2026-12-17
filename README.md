@@ -45,22 +45,23 @@
 
 <div align="center">
 
+<h2>⭐ Mohamed Abo-Elsoud</h2>
+<h4>Team Leader · QA Engineer</h4>
+
 <table>
   <tr>
-    <td align="center" width="220">👨‍💻<br><b>Mohamed Abo-Elsoud</b><br><sub>⭐ Team Leader · QA Engineer</sub></td>
     <td align="center" width="220">👨‍💻<br><b>Ahmed Abdelaziz</b><br><sub>QA Engineer</sub></td>
     <td align="center" width="220">👩‍💻<br><b>Rowaida Ashraf</b><br><sub>QA Engineer</sub></td>
+    <td align="center" width="220">👨‍💻<br><b>Mohamed Ali</b><br><sub>QA Engineer</sub></td>
   </tr>
   <tr>
-    <td align="center">👨‍💻<br><b>Mohamed Ali</b><br><sub>QA Engineer</sub></td>
     <td align="center">👨‍💻<br><b>Ahmed Slama</b><br><sub>QA Engineer</sub></td>
     <td align="center">👩‍💻<br><b>Menna Osama</b><br><sub>QA Engineer</sub></td>
+    <td align="center">🤝<br><b>One Team</b><br><sub>Manual · API · Automation</sub></td>
   </tr>
 </table>
 
-<sub>Every member contributed to Manual, API and Automation testing.</sub>
-
-**🎓 Supervised by Eng. Basel Abdelsalam**
+<h3>🎓 Supervised by Eng. Basil Abdelsalam</h3>
 
 </div>
 
